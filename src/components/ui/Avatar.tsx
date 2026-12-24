@@ -23,7 +23,8 @@ export function Avatar({ src, alt, size = "md", className, online }: AvatarProps
       <img
         src={assetPath(src)}
         alt={alt}
-        loading="lazy"
+        loading="eager"
+        decoding="async"
         className="h-full w-full rounded-full object-cover border border-white/[0.12] bg-[#12151C]"
       />
       {online && (
