@@ -1,0 +1,31 @@
+{
+  "name": "NEXO — Conexiones, talentos y oportunidades",
+  "short_name": "NEXO",
+  "description": "Las conexiones correctas pueden cambiarlo todo. Plataforma social de conexiones, talentos y oportunidades económicas.",
+  "start_url": "/nexo-mvp/",
+  "scope": "/nexo-mvp/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0B0D12",
+  "theme_color": "#0B0D12",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "/nexo-mvp/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/nexo-mvp/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/nexo-mvp/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
